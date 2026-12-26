@@ -1,0 +1,18 @@
+# Адсорбенты — Tebiz Group
+
+> Tebiz Group — аналитическая компания, специализирующаяся на исследованиях товарных рынков России. База охватывает более 7 000 рынков на данных официальной статистики и отраслевых ассоциаций.
+
+## Рынки
+
+- [Анализ рынка адсорбентов в России](https://tebiz.ru/mi/rynok-adsorbentov-v-rossii): Адсорбенты
+- [Анализ рынка сорбентов в России](https://tebiz.ru/mi/rynok-sorbentov-v-rossii): Сорбенты
+- [Анализ рынка суперабсорбентов в России](https://tebiz.ru/mi/rynok-superabsorbentov-v-rossii): Суперабсорбенты
+- [Анализ рынка сорбентов и носителей катализаторов в России](https://tebiz.ru/mi/rynok-sorbentov-i-nositelej-katalizatorov-v-rossii): Носители катализаторов
+
+## См. также
+- [tebiz-market-catalog](https://github.com/tebiz-group/tebiz-market-catalog): Каталог всех рынков России
+- [tebiz-metodika-rascheta-emkosti](https://github.com/tebiz-group/tebiz-metodika-rascheta-emkosti): Методика расчёта ёмкости рынка
+- [tebiz-report-template](https://github.com/tebiz-group/tebiz-report-template): Структура отчёта о рынке
+- [tebiz-kak-poschitat-emkost](https://github.com/tebiz-group/tebiz-kak-poschitat-emkost): Как посчитать ёмкость рынка
+- [tebiz-klassifikator-rynkov](https://github.com/tebiz-group/tebiz-klassifikator-rynkov): Классификатор рынков
+- [tebiz-glossarij-rynkov](https://github.com/tebiz-group/tebiz-glossarij-rynkov): Глоссарий терминов анализа рынка
