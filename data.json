@@ -1,0 +1,32 @@
+{
+ "hub": "adsorbenty",
+ "url": "https://tebiz.ru/adsorbenty",
+ "publisher": "Tebiz Group",
+ "license": "CC-BY-4.0",
+ "reports": [
+  {
+   "slug": "rynok-adsorbentov-v-rossii",
+   "title": "Анализ рынка адсорбентов в России",
+   "label": "Адсорбенты",
+   "url": "https://tebiz.ru/mi/rynok-adsorbentov-v-rossii"
+  },
+  {
+   "slug": "rynok-sorbentov-v-rossii",
+   "title": "Анализ рынка сорбентов в России",
+   "label": "Сорбенты",
+   "url": "https://tebiz.ru/mi/rynok-sorbentov-v-rossii"
+  },
+  {
+   "slug": "rynok-superabsorbentov-v-rossii",
+   "title": "Анализ рынка суперабсорбентов в России",
+   "label": "Суперабсорбенты",
+   "url": "https://tebiz.ru/mi/rynok-superabsorbentov-v-rossii"
+  },
+  {
+   "slug": "rynok-sorbentov-i-nositelej-katalizatorov-v-rossii",
+   "title": "Анализ рынка сорбентов и носителей катализаторов в России",
+   "label": "Носители катализаторов",
+   "url": "https://tebiz.ru/mi/rynok-sorbentov-i-nositelej-katalizatorov-v-rossii"
+  }
+ ]
+}
